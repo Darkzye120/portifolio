@@ -1,0 +1,110 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: var(--space-xl);
+  align-items: center;
+}
+
+.textSide {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.sectionTitle {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.sectionTitle span {
+  color: var(--color-accent);
+}
+
+.description {
+  font-size: 1.15rem;
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+}
+
+.diffGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+  margin-top: var(--space-md);
+}
+
+.diffItem {
+  display: flex;
+  gap: var(--space-sm);
+  background: rgba(255, 255, 255, 0.02);
+  padding: var(--space-md);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+}
+
+.diffIcon {
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.diffItem h3 {
+  font-size: 1rem;
+  margin-bottom: var(--space-xs);
+}
+
+.diffItem p {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+}
+
+.missionCards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.missionCard {
+  background: var(--color-surface);
+  padding: var(--space-md);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  transition: all var(--transition-fast);
+}
+
+.missionCard:hover {
+  border-color: var(--color-accent);
+  transform: translateX(10px);
+}
+
+.cardIcon {
+  color: var(--color-accent);
+  margin-bottom: var(--space-xs);
+}
+
+.missionCard h3 {
+  font-size: 1.25rem;
+  margin-bottom: var(--space-xs);
+}
+
+.missionCard p {
+  font-size: 0.95rem;
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 992px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+
+  .sectionTitle {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .diffGrid {
+    grid-template-columns: 1fr;
+  }
+}

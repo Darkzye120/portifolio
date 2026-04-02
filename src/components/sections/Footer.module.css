@@ -1,0 +1,127 @@
+.footer {
+  background: var(--color-bg);
+  padding: var(--space-xxl) 0 var(--space-md);
+  border-top: 1px solid var(--color-border);
+}
+
+.grid {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: var(--space-xl);
+  flex-wrap: wrap;
+  gap: var(--space-xl);
+}
+
+.brandSide {
+  max-width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.logo {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--color-text-primary);
+}
+
+.logo span {
+  color: var(--color-accent);
+}
+
+.tagline {
+  color: var(--color-text-secondary);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.socials {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.socials a {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-secondary);
+  transition: all var(--transition-fast);
+}
+
+.socials a:hover {
+  background: var(--color-accent);
+  color: white;
+  transform: translateY(-3px);
+}
+
+.linksSide {
+  display: flex;
+  gap: var(--space-xl);
+}
+
+.linkColumn h4 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: var(--space-md);
+  color: var(--color-text-primary);
+}
+
+.linkColumn ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.linkColumn ul li a {
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+}
+
+.linkColumn ul li a:hover {
+  color: var(--color-accent);
+}
+
+.contactList li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+}
+
+.bottomBar {
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--color-text-secondary);
+  font-size: 0.85rem;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.heart {
+  color: #ff4d4d;
+}
+
+@media (max-width: 992px) {
+  .linksSide {
+    gap: var(--space-lg);
+  }
+}
+
+@media (max-width: 768px) {
+  .grid {
+    flex-direction: column;
+  }
+  
+  .linksSide {
+    flex-direction: column;
+    gap: var(--space-lg);
+  }
+}
